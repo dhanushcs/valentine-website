@@ -1,0 +1,104 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+/* Backgrounds */
+.valentine-bg {
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.celebrate-bg {
+  background: radial-gradient(circle, #ff758c, #ff7eb3);
+  height: 100vh;
+  text-align: center;
+  color: white;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+h1 {
+  color: #ff4d6d;
+}
+
+.sub-text {
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+/* Buttons */
+.buttons {
+  position: relative;
+  height: 100px;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+#yesBtn:hover {
+  transform: scale(1.1);
+}
+
+#noBtn {
+  background: #ddd;
+  position: absolute;
+}
+
+/* Celebration */
+.celebrate-container {
+  margin-top: 100px;
+}
+
+.character {
+  font-size: 80px;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+/* Floating Hearts */
+.hearts::before {
+  content: "💖 💕 💘 💗 💓";
+  position: absolute;
+  width: 100%;
+  animation: hearts 10s linear infinite;
+}
+
+@keyframes hearts {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-100vh); }
+}
